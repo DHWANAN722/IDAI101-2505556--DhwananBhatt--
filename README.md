@@ -1,4 +1,5 @@
 Crypto Volatility Visualizer – Project Description
+APP LINK:https://txzfhveqehusmdzf4vfhhf.streamlit.app
 
 The Crypto Volatility Visualizer is an interactive Streamlit dashboard designed to demonstrate how mathematical modeling and real-world financial data can be combined to analyze cryptocurrency price behavior. The application integrates data processing, simulation techniques, statistical analysis, and dynamic visualization into a single cohesive platform. Its purpose is to explore and compare patterns of price stability and volatility using both real market data and mathematically generated simulations.
 
